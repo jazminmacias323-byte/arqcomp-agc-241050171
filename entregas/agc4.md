@@ -1,4 +1,4 @@
-# Laboratorio 11: Memoria y E/S
+# Laboratorio 11: DMA y Video 
 
 Aquí puedes consultar el documento completo en PDF:
 
