@@ -1,4 +1,4 @@
-# Laboratorio 10: Memoria y E/S
+# Laboratorio 10: Interconexión y adquisicion
 
 Aquí puedes consultar el documento completo en PDF:
 
