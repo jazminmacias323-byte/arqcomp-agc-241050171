@@ -1,4 +1,4 @@
-# Laboratorio 8 y 9: Memoria y E/S
+# Laboratorio 8 y 9: Interrupciones y la 1202
 
 Aquí puedes consultar el documento completo en PDF:
 
